@@ -43,7 +43,7 @@ a system of witnesses and watchers enables users to manage trust in a distribute
 | KERI: A Security Analysis | This work describes KERI and analyzes the security properties it provides to its users both in the role of controllers and of validators. | [Full report](https://doi.org/10.3929/ethz-b-000735690) |
 
 # Use Cases
-National digital identity systems aim at providing an ecosystem of digital credentials, covering sector-specific use cases in health, finance, education, etc. We explore how the technology could be used to implement a security-critical credential: an electronic personnel security clearance  (e-PSP). 
+National digital identity systems aim at providing an ecosystem of digital credentials, covering sector-specific use cases in health, finance, education, etc.  
 
 | Title | Description | Links | 
 | -------- | -------- | -------- |
