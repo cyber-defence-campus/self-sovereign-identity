@@ -47,4 +47,4 @@ National digital identity systems aim at providing an ecosystem of digital crede
 
 | Title | Description | Links | 
 | -------- | -------- | -------- |
-| Electronic Personnel Security Clearance (e-PSP) | A proof-of-concept for electronic personal security clearances based on the SWIYU trust infrastructure. | [Full report](https://www.utupub.fi/items/0f9e0f7a-7d16-4b64-88c2-c468e073c18c), [e-PSP Demo](https://epsp.ch/)|
+| Electronic Personnel Security Clearance (e-PSP) | A proof-of-concept for electronic personal security clearances based on the SWIYU trust infrastructure. | [Full report](https://www.utupub.fi/items/0f9e0f7a-7d16-4b64-88c2-c468e073c18c)|
