@@ -8,14 +8,15 @@ Our work covers important challenges across the SSI stack: key recovery for iden
 For questions, collaborations, or access to additional materials, please contact us through cydcampus@ar.admin.ch
 
 
-# Security Testing 
-Security testing involves threat modeling, creation of attack trees, and vulnerability analysis of the Swiss e-ID trust infrastructure.
+# Infrastructure Security 
+Infrastructure Security testing involves threat modeling, creation of attack trees, and vulnerability analysis of the Swiss e-ID trust infrastructure.
 We scrutinized the security of protocols, implementations and mobile platforms. 
 
 
 | Title | Description | Links | 
 | -------- | -------- | -------- |
-| SWIYU Infrastructure | A rigorous security analysis of the Swiss trust infrastructure. | [Full report](https://github.com/user-attachments/files/21157739/Security_Analysis_of_the_Swiss_e_ID___Trust_Infrastructure.pdf), [Presentation in e-ID participation meeting (July 2025)](https://youtu.be/ASgnpElZsk0?si=IzKH53iatFxuzroD&t=2663) |
+| Swiss e-ID and Post-Quantum Cryptography | Our partners at HEIG-VD evaluated the post-quantum readiness of the Swiss e-ID stack (as of 18.11.2026)  | [Full report](https://github.com/cyber-defence-campus/self-sovereign-identity/blob/main/reports/Quantum-Resilient-Swiss-e-ID-2026.pdf) |
+| SWIYU Security Testing | A rigorous security analysis of the Swiss trust infrastructure. | [Full report](https://github.com/user-attachments/files/21157739/Security_Analysis_of_the_Swiss_e_ID___Trust_Infrastructure.pdf), [Presentation in e-ID participation meeting (July 2025)](https://youtu.be/ASgnpElZsk0?si=IzKH53iatFxuzroD&t=2663) |
 | SWIYU Wallet | Evaluation of the security of the Swiss e-ID mobile wallet (beta version), swiyu, with a specific focus on the Android platform.  | [Full report](https://github.com/cyber-defence-campus/self-sovereign-identity/blob/main/reports/Security_Analysis_of_Mobile_e_ID_Wallet_Applications-2025.pdf) |
 
 
