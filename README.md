@@ -9,7 +9,7 @@ For questions, collaborations, or access to additional materials, please contact
 
 
 # Infrastructure Security 
-Infrastructure Security testing involves threat modeling, creation of attack trees, and vulnerability analysis of the Swiss e-ID trust infrastructure.
+Infrastructure security testing involves threat modeling, creation of attack trees, and vulnerability analysis of the Swiss e-ID trust infrastructure.
 We scrutinized the security of protocols, implementations and mobile platforms. 
 
 
